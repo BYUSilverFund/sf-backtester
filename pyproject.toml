@@ -1,6 +1,6 @@
 [project]
 name = "sf-backtester"
-version = "0.2.0"
+version = "0.2.2"
 description = "Multi-node parallelized backtesting tool for BYU Silver Fund Quant Team."
 readme = "README.md"
 requires-python = ">=3.13"
